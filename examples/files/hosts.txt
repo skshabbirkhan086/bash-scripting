@@ -1,0 +1,2 @@
+# Replace these with verified lab SSH aliases.
+localhost

@@ -1,0 +1,3 @@
+# Replace with your configured profiles.
+lab-dev
+lab-qa

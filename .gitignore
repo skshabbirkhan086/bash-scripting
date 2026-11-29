@@ -1,0 +1,26 @@
+# Keep practice outputs under work/ or outside the repository.
+/work/
+/reports/
+/output/
+*.log
+*.log.gz
+*.tar.gz
+*.snap
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+.terraform/
+.terraform.lock.hcl
+*.pem
+*.key
+*.p12
+.env
+.env.*
+*.secret.json
+*curl-config*
+restore-metadata.json
+__pycache__/
+# Tracked synthetic example log
+!examples/files/app.log

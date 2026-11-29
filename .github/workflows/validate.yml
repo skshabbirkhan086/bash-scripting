@@ -1,0 +1,20 @@
+name: Bash lab validation
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install local test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y jq rsync gettext-base curl git python3
+      - name: Validate inventory and syntax
+        run: bash tests/validate.sh
+      - name: Run local and mock behavioral checks
+        run: bash tests/smoke.sh

@@ -1,0 +1,10 @@
+groups:
+  - name: lab
+    rules:
+      - alert: LabTargetDown
+        expr: up == 0
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Lab scrape target down"
